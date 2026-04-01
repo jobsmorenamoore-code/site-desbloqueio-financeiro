@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desbloqueio Financeiro em 24h</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* CONFIGURAÇÕES GERAIS - TEMA ESCURO */
+        :root {
+            --primary: #C5A377; /* Ouro Suave */
+            --bg-dark: #0A0A0A; /* Preto Profundo */
+            --bg-card: #141414; /* Cinza Escuro */
+            --text-light: #F2F2F2;
+            --text-muted: #A0A0A0;
+            --white: #FFFFFF;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--bg-dark); color: var(--text-light); overflow-x: hidden; }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+        .text-center { text-align: center; }
+
+        /* HEADER */
+        header { padding: 40px 0; text-align: center; letter-spacing: 3px; font-weight: 300; text-transform: uppercase; font-size: 0.7rem; color: var(--primary); }
+
+        /* HERO SECTION */
+        .hero { padding: 80px 0 100px; }
+        h1 { font-size: 3.5rem; line-height: 1.1; margin-bottom: 25px; color: var(--white); font-weight: 700; }
+        h1 span { color: var(--primary); }
+        .subheadline { font-size: 1.25rem; margin-bottom: 40px; color: var(--text-muted); font-weight: 300; max-width: 700px; margin-left: auto; margin-right: auto; }
+
+        /* BOTÃO */
+        .btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: var(--bg-dark);
+            padding: 22px 50px;
+            border-radius: 2px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover { background-color: #E0BC8D; transform: scale(1.02); box-shadow: 0 0 30px rgba(197, 163, 119, 0.4); }
+
+        /* SEÇÕES DE TEXTO */
+        .section-text { padding: 80px 0; border-top: 1px solid #1A1A1A; }
+        .section-text h2 { font-size: 2.2rem; margin-bottom: 30px; color: var(--white); }
+        .section-text p { font-size: 1.1rem; color: var(--text-muted); margin-bottom: 20px; line-height: 1.8; }
+
+        /* BÔNUS EXCLUSIVO - DESTAQUE */
+        .bonus-box {
+            background-color: var(--bg-card);
+            border: 1px solid var(--primary);
+            padding: 60px 40px;
+            border-radius: 4px;
+            margin: 60px 0;
+            text-align: center;
+        }
+        .bonus-tag {
+            color: var(--primary);
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 15px;
+        }
+        .bonus-box h3 { font-size: 2.2rem; margin-bottom: 20px; color: var(--white); }
+        .bonus-box p { color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+
+        /* DEPOIMENTOS */
+        .testimonials { padding: 100px 0; background-color: #0F0F0F; }
+        .test-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 50px; }
+        .test-card { background: var(--bg-dark); padding: 40px; border-radius: 4px; border: 1px solid #1A1A1A; font-style: italic; }
+        .test-card b { display: block; margin-top: 25px; font-style: normal; color: var(--primary); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; }
+
+        /* PREÇO FINAL */
+        .cta-final { padding: 120px 0; background: linear-gradient(180deg, #0A0A0A 0%, #141414 100%); text-align: center; border-top: 1px solid #1A1A1A; }
+        .price-tag { margin: 40px 0; }
+        .old-price { text-decoration: line-through; opacity: 0.4; font-size: 1.3rem; }
+        .new-price { font-size: 5rem; color: var(--primary); font-weight: 700; margin: 10px 0; }
+        .cta-final p { opacity: 0.6; margin-bottom: 10px; }
+
+        /* FAQ */
+        .faq { padding: 100px 0; max-width: 700px; margin: 0 auto; }
+        .faq h2 { text-align: center; margin-bottom: 60px; color: var(--white); }
+        .faq-item { margin-bottom: 40px; }
+        .faq-item h4 { margin-bottom: 12px; color: var(--primary); font-size: 1.1rem; }
+        .faq-item p { color: var(--text-muted); line-height: 1.6; }
+
+        /* FOOTER */
+        footer { padding: 60px 0; text-align: center; font-size: 0.75rem; color: #444; border-top: 1px solid #1A1A1A; letter-spacing: 1px; }
+
+        /* MOBILE */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .new-price { font-size: 3.5rem; }
+            .section-text h2 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>Desbloqueio Financeiro em 24h</header>
+
+    <!-- HERO SECTION -->
+    <section class="container text-center">
+        <div class="hero">
+            <h1>Sua mente pode estar <span>travando</span> o seu dinheiro.</h1>
+            <p class="subheadline">Nas próximas 24 horas, vamos remover os bloqueios invisíveis que impedem a prosperidade de chegar até você. Prático, direto e imediato.</p>
+            <a href="#checkout" class="btn">Quero meu desbloqueio agora</a>
+        </div>
+    </section>
+
+    <!-- O QUE VOCÊ VAI RECEBER -->
+    <section class="container section-text text-center">
+        <h2>O fim da sensação de esforço inútil</h2>
+        <p>Você já sentiu que, por mais que trabalhe, o dinheiro parece fugir? Isso acontece porque sua frequência interna está configurada para a escassez.</p>
+        <p>Neste treinamento, você terá acesso ao interruptor que vira essa chave. Sem teorias cansativas, vamos direto ao que importa: limpar os ruídos mentais e alinhar sua ação para o recebimento.</p>
+    </section>
+
+    <!-- BÔNUS EXCLUSIVO -->
+    <section class="container">
+        <div class="bonus-box">
+            <span class="bonus-tag">Bônus Exclusivo</span>
+            <h3>Lista de Sinais de Desbloqueio</h3>
+            <p>Como saber se o método está funcionando? Você receberá um guia detalhado para identificar os sinais reais de que o fluxo financeiro foi reaberto em sua vida. Aprenda a ler os movimentos do dinheiro ao seu redor.</p>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="text-center" style="color: var(--white); margin-bottom: 20px;">Relatos de quem destravou</h2>
+            <div class="test-grid">
+                <div class="test-card">
+                    "Fiz o exercício principal e, no dia seguinte, recebi uma notificação de um valor que eu nem esperava mais receber. A energia finalmente andou."
+                    <b>Mariana Costa</b>
+                </div>
+                <div class="test-card">
+                    "O guia de sinais é fantástico. Comecei a notar as oportunidades aparecendo em poucas horas. Me deu uma segurança que eu não tinha antes."
+                    <b>Ana Beatriz L.</b>
+                </div>
+                <div class="test-card">
+                    "Direto e muito poderoso. Mudou minha forma de lidar com o dinheiro e as entradas financeiras aumentaram na mesma semana."
+                    <b>Carla Mendonça</b>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFERTA FINAL -->
+    <section id="checkout" class="cta-final">
+        <div class="container">
+            <h2 style="color: var(--white);">Comece seu desbloqueio agora</h2>
+            <p>Acesso imediato ao método + Lista de Sinais</p>
+            
+            <div class="price-tag">
+                <div class="old-price">De R$ 197</div>
+                <div class="new-price">R$ 47</div>
+                <p>À vista ou em até 12x no cartão</p>
+            </div>
+
+            <a href="#" class="btn">EU QUERO MEU DESTREVE AGORA</a>
+            
+            <div style="margin-top: 50px; display: flex; justify-content: center; gap: 30px; opacity: 0.4; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px;">
+                <span>🔒 Pagamento Seguro</span>
+                <span>✅ 7 Dias de Garantia</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="container faq">
+        <h2>Dúvidas Frequentes</h2>
+        <div class="faq-item">
+            <h4>Preciso de muito tempo?</h4>
+            <p>Não. O método foi desenhado para ser aplicado em menos de 45 minutos. O foco é resultado prático e imediato.</p>
+        </div>
+        <div class="faq-item">
+            <h4>Como recebo o acesso?</h4>
+            <p>Imediatamente após a confirmação do pagamento, você recebe os dados de acesso direto no seu e-mail.</p>
+        </div>
+        <div class="faq-item">
+            <h4>E se eu não sentir diferença?</h4>
+            <p>Você tem 7 dias de garantia total. Se o método não fizer sentido para você, devolvemos 100% do seu investimento.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 DESBLOQUEIO FINANCEIRO EM 24H • TODOS OS DIREITOS RESERVADOS</p>
+            <p style="margin-top: 10px; opacity: 0.5;">Suporte: contato@seudominio.com.br</p>
+        </div>
+    </footer>
+
+</body>
+</html>
